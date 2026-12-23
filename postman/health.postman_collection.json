@@ -1,0 +1,21 @@
+{
+  "info": {
+    "name": "LexiFlow local",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{"key": "baseUrl", "value": "http://127.0.0.1:8000"}],
+  "item": [{
+    "name": "Health check",
+    "request": {"method": "GET", "url": "{{baseUrl}}/health"},
+    "event": [{
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test('HTTP 200', () => pm.response.to.have.status(200))",
+          "pm.test('Healthy JSON', () => pm.expect(pm.response.json()).to.eql({status: 'ok'}))"
+        ]
+      }
+    }]
+  }]
+}
