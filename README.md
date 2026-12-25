@@ -1,6 +1,6 @@
 # LexiFlow Backend
 
-Backend Python độc lập cho LexiFlow. Bài đầu tiên dùng FastAPI để kiểm tra server. Ứng dụng Swift vẫn đồng bộ qua CloudKit.
+Backend Python độc lập cho LexiFlow. Ứng dụng Swift vẫn đồng bộ qua CloudKit.
 
 ## Chạy trên máy
 
