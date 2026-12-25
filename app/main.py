@@ -18,3 +18,8 @@ def health() -> HealthResponse:
 @app.get("/hello")
 def hello() -> dict[str, str]:
     return {"message": "Hello, LexiFlow!"}
+
+
+@app.get("/hello/{name}")
+def hello_name(name: str) -> dict[str, str]:
+    return {"message": f"Hello, {name}!"}
