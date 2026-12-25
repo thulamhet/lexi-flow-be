@@ -1,25 +1,25 @@
 # LexiFlow Backend
 
-Backend Python độc lập cho LexiFlow. Ứng dụng Swift vẫn đồng bộ qua CloudKit.
+A standalone Python backend for LexiFlow. The Swift apps still sync through CloudKit.
 
-## Chạy trên máy
+## Run locally
 
-Cài uv rồi chạy trong thư mục gốc của repo.
+Install uv, then run these commands from the repository root.
 
 ```sh
 uv sync --locked
 uv run uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-Mở [Swagger UI](http://127.0.0.1:8000/docs) hoặc [đọc bài 1](docs/01-fastapi.md).
+Open [Swagger UI](http://127.0.0.1:8000/docs) or [read lesson 1](docs/01-fastapi.md). The lessons are written in Vietnamese.
 
-## Kiểm thử
+## Testing
 
 ```sh
 uv run pytest -q
 ```
 
-Khi server đang chạy, dùng Postman CLI để kiểm tra qua HTTP.
+While the server is running, use the Postman CLI to check it over HTTP.
 
 ```sh
 postman collection run postman/health.postman_collection.json
