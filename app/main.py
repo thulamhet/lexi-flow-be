@@ -13,3 +13,8 @@ class HealthResponse(BaseModel):
 @app.get("/health", tags=["system"])
 def health() -> HealthResponse:
     return HealthResponse(status="ok")
+
+
+@app.get("/hello")
+def hello() -> dict[str, str]:
+    return {"message": "Hello, LexiFlow!"}
